@@ -226,6 +226,8 @@ print(result.text)      # the lyric lines
 
 ### What makes it work on songs
 
+![Six problems with songs and what the engine does about them](media/signs/fixes.jpg)
+
 Singing voice is hard. Plain speech models repeat themselves, hallucinate lyrics over
 instrumentals, and split words across a chorus. The pipeline handles each of those:
 
@@ -246,6 +248,8 @@ instrumentals, and split words across a chorus. The pipeline handles each of tho
 | The base model writes Bangla badly | Use a Bangla fine tune, `mozilla-ai/whisper-large-v3-turbo-bn` |
 
 ### The model matters most
+
+![Word error rate on Bengali: general model 55%, Bangla fine tune 9.7%, fast Bangla 11%](media/signs/models.jpg)
 
 A general Whisper model writes Bangla poorly. The Bangla fine tunes of Whisper large v3
 are far better, and they write the lyrics in Bangla script instead of romanised Bangla.
@@ -1090,3 +1094,9 @@ MIT. MASH-Mix-Audio-and-Text V0.6.2. Copyright (c) 2026 MASH.
 The models themselves keep their own licences. Several of the best Bangla voices are
 released under non commercial terms, so check `mash-mix models` before shipping a
 product. `mash-mix doctor` prints the licences of the models it finds locally.
+
+<!-- sign:start -->
+![MASHWOOD CREATIONS, in fire coloured glass over broken blue glass](media/signs/signature.jpg)
+
+The glass film and signs on this page are made with [`mash-tube-glass-effect-promo`](https://github.com/kdbn121/mash-mighty/tree/main/skills/mash-tube-glass-effect-promo).
+<!-- sign:end -->
