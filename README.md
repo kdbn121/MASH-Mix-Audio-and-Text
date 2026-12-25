@@ -17,6 +17,24 @@ on Windows, Linux, macOS, Android and iOS from the same code.
 pip install "mash-mix-audio-and-text[full] @ git+https://github.com/kdbn121/MASH-Mix-Audio-and-Text.git"
 ```
 
+<!-- space:start -->
+## Step inside
+
+https://github.com/user-attachments/assets/de9cfbd5-b413-4017-b997-484d345f6329
+
+Turn the sound on. 24 seconds. [Download it in full size](https://github.com/kdbn121/MASH-Mix-Audio-and-Text/raw/main/media/space.mp4).
+
+| | |
+|---|---|
+| ![A sound wave of light over a dark sea](media/space-1.webp) | ![A glowing core with three turning rings](media/space-2.webp) |
+| **1. Sound goes in**<br>A song, an interview, a voice note, or a link. | **2. The core listens**<br>One engine, and it picks a listening model that your computer has. |
+| ![The engine's real page floats in space and writes lyrics](media/space-3.webp) | ![Two lines of Bangla light up from left to right](media/space-4.webp) |
+| **3. Press one button**<br>Or type one line. Both do the same job. | **4. Bangla comes out**<br>Written in Bangla script, with the time of every line. |
+
+The light shapes are drawn. The floating screen is the real one, with real clicks.
+
+<!-- space:end -->
+
 ## Watch it work
 
 https://github.com/user-attachments/assets/cde364b2-af1d-4b2a-9f0a-27e59e9170e3
