@@ -1,6 +1,6 @@
 <div align="center">
 
-![Sound goes into a working engine and written Bangla comes out on a paper strip](media/hero.webp)
+![Sound goes in. Bangla comes out. Written in blue and gold glass](media/hero.webp)
 
 # MASH-Mix-Audio-and-Text
 
@@ -17,29 +17,14 @@ on Windows, Linux, macOS, Android and iOS from the same code.
 pip install "mash-mix-audio-and-text[full] @ git+https://github.com/kdbn121/MASH-Mix-Audio-and-Text.git"
 ```
 
-<!-- space:start -->
-## Step inside
-
-https://github.com/user-attachments/assets/de9cfbd5-b413-4017-b997-484d345f6329
-
-Turn the sound on. 24 seconds. [Download it in full size](https://github.com/kdbn121/MASH-Mix-Audio-and-Text/raw/main/media/space.mp4).
-
-| | |
-|---|---|
-| ![A sound wave of light over a dark sea](media/space-1.webp) | ![A glowing core with three turning rings](media/space-2.webp) |
-| **1. Sound goes in**<br>A song, an interview, a voice note, or a link. | **2. The core listens**<br>One engine, and it picks a listening model that your computer has. |
-| ![The engine's real page floats in space and writes lyrics](media/space-3.webp) | ![Two lines of Bangla light up from left to right](media/space-4.webp) |
-| **3. Press one button**<br>Or type one line. Both do the same job. | **4. Bangla comes out**<br>Written in Bangla script, with the time of every line. |
-
-The light shapes are drawn. The floating screen is the real one, with real clicks.
-
-<!-- space:end -->
-
+<!-- film:start -->
 ## Watch it work
 
-https://github.com/user-attachments/assets/cde364b2-af1d-4b2a-9f0a-27e59e9170e3
+https://github.com/user-attachments/assets/49383363-12ea-486c-9ef9-3005d9153bc9
 
-Under a minute, no sound. [Download it in full size](https://github.com/kdbn121/MASH-Mix-Audio-and-Text/raw/main/media/film.mp4).
+Turn the sound on. 54 seconds. The commands and the page are real. [Download it in full size](https://github.com/kdbn121/MASH-Mix-Audio-and-Text/raw/main/media/glass-film.mp4).
+
+<!-- film:end -->
 
 ### Type a line
 
@@ -53,15 +38,15 @@ Under a minute, no sound. [Download it in full size](https://github.com/kdbn121/
 
 ### If one engine is missing, it takes the next
 
-![Four engines are not installed, so the fifth one runs](media/ladder.webp)
+![Three glass signs: if one engine is missing it tries the next, and the first one that works does your song](media/ladder.webp)
 
 ### The same line on every device
 
-![A laptop, a server, a phone, a tablet and a Raspberry Pi each run the same engine](media/devices.webp)
+![Four glass signs: a laptop, a server, a phone and a Raspberry Pi all run the same line](media/devices.webp)
 
 ### 11 ways to listen, 8 ways to speak
 
-![The names of all the listening and speaking backends](media/many.webp)
+![11 ways to listen, 8 ways to speak, in silver and orange glass](media/many.webp)
 
 <details>
 <summary>What is real in the film, and what is drawn</summary>
@@ -72,7 +57,7 @@ computer voice reads invented Bangla lines over generated music.
 
 [`demo/serve.py`](demo/serve.py) runs the engine with one small open Bangla model from
 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), so that it could be filmed on a machine without a graphics card. On your computer the
-engine picks a larger model when it can. To film it again: [`demo/record.mjs`](demo/record.mjs) and [`demo/scenes.js`](demo/scenes.js).
+engine picks a larger model when it can. The screens are filmed with [`demo/record.mjs`](demo/record.mjs). The glass film around them is made with the skill [`mash-tube-glass-effect-promo`](https://github.com/kdbn121/mash-mighty/tree/main/skills/mash-tube-glass-effect-promo) from [`demo/film.json`](demo/film.json).
 
 </details>
 

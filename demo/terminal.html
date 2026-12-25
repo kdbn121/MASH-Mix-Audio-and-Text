@@ -1,6 +1,6 @@
 <!doctype html><meta charset="utf-8"><title>Terminal</title><style>
 @font-face{font-family:M;src:url(/font/space-mono-latin-400-normal.woff2)}@font-face{font-family:B;src:url(/font/baloo-da.woff2);font-weight:400 800}
 body{margin:0;background:#06201e;color:#d8fff8;font:27px/1.6 M,B,monospace;padding:34px 42px;height:810px;box-sizing:border-box;overflow:hidden}
-.p{color:#ff7a59}.o{color:#9fd8ce;white-space:pre-wrap;margin-bottom:14px}.o.big{font:600 48px/1.4 B;color:#fff}#c{display:inline-block;width:12px;height:30px;background:#ff7a59;vertical-align:-5px}</style>
+.p{color:#ffd02e}.o{color:#9fd8ce;white-space:pre-wrap;margin-bottom:14px}.o.big{font:600 48px/1.4 B;color:#fff}#c{display:inline-block;width:12px;height:30px;background:#ffd02e;vertical-align:-5px}</style>
 <div id="log"></div><div id="line"><span class="p">$ </span><span id="cmd"></span><span id="c"></span></div>
 <script>window.out=(cmd,text,big)=>{const l=document.querySelector('#log');l.insertAdjacentHTML('beforeend','<div><span class="p">$ </span><span></span></div><div class="o'+(big?' big':'')+'"></div>');l.children[l.children.length-2].lastChild.textContent=cmd;l.lastChild.textContent=text;document.querySelector('#cmd').textContent='';while(document.body.scrollHeight>812&&l.children.length>2)l.firstChild.remove()}</script>
