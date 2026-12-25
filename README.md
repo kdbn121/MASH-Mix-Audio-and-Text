@@ -1,6 +1,15 @@
+<div align="center">
+
+![Sound goes into a working engine and written Bangla comes out on a paper strip](media/hero.webp)
+
 # MASH-Mix-Audio-and-Text
 
-**One speech engine for every device.** Analysis, stem extraction, song to lyric, text to speech, speech to text and speech to speech, running on Windows, Linux, macOS, Android and iOS from the same code.
+**One speech engine for every device.** Analysis, stem extraction, song to lyric, text to speech, speech to text and speech to speech,
+on Windows, Linux, macOS, Android and iOS from the same code.
+
+[Watch the film](#watch-it-work) | [Install](#install) | [Quick start](#quick-start) | [The Chrome panel](https://github.com/kdbn121/MASH-Mix-Audio-and-Text-Extension)
+
+</div>
 
 **Bangla is not an afterthought here.** Bangladeshi Bangla (`bn-BD`) and Indian Bengali (`bn-IN`) are first class: separate language tags, separate text preparation, separate regional detection, and models that actually speak them.
 
@@ -8,10 +17,52 @@
 pip install "mash-mix-audio-and-text[full] @ git+https://github.com/kdbn121/MASH-Mix-Audio-and-Text.git"
 ```
 
+## Watch it work
+
+https://github.com/user-attachments/assets/cde364b2-af1d-4b2a-9f0a-27e59e9170e3
+
+Under a minute, no sound. [Download it in full size](https://github.com/kdbn121/MASH-Mix-Audio-and-Text/raw/main/media/film.mp4).
+
+### Type a line
+
+![Three commands in a terminal: a number in Bangla words, Bangla from English letters, and a song turned into lyrics](media/terminal.webp)
+
+### Or press a button
+
+![The engine's own page measures a song and then writes its lyrics](media/page.webp)
+
+`mash-mix serve` opens this page on your own computer.
+
+### If one engine is missing, it takes the next
+
+![Four engines are not installed, so the fifth one runs](media/ladder.webp)
+
+### The same line on every device
+
+![A laptop, a server, a phone, a tablet and a Raspberry Pi each run the same engine](media/devices.webp)
+
+### 11 ways to listen, 8 ways to speak
+
+![The names of all the listening and speaking backends](media/many.webp)
+
+<details>
+<summary>What is real in the film, and what is drawn</summary>
+
+Every command in the terminal was really run and its real answer is shown, mistakes included. The page is the real page. The pointer is
+drawn on top, the waiting is cut short, and for the song only the lines of lyrics are shown out of what the command prints. The song comes from [`demo/make_song.py`](demo/make_song.py): an open
+computer voice reads invented Bangla lines over generated music.
+
+[`demo/serve.py`](demo/serve.py) runs the engine with one small open Bangla model from
+[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), so that it could be filmed on a machine without a graphics card. On your computer the
+engine picks a larger model when it can. To film it again: [`demo/record.mjs`](demo/record.mjs) and [`demo/scenes.js`](demo/scenes.js).
+
+</details>
+
 ---
 
 ## Table of contents
 
+- [Watch it work](#watch-it-work)
 - [Why this exists](#why-this-exists)
 - [Install](#install)
 - [Quick start](#quick-start)
