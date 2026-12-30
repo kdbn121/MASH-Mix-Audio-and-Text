@@ -588,6 +588,11 @@ def _sweep_fractions(
         return []
 
     projected = centred.dot(direction)
+    # The sign of the direction differs from one machine to another, so the
+    # sweep is always counted from the colour that was seen first.
+    if float(projected[0]) > float(projected.max() + projected.min()) / 2.0:
+        direction = -direction
+        projected = -projected
     span = float(projected.max() - projected.min())
     if span < 12.0:
         # The colour does not move, so the line is not swept.
