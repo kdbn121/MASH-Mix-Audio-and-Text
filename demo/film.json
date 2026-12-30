@@ -1,0 +1,109 @@
+{
+ "title": "MASH-Mix|engine",
+ "colors": [
+  "#0a5cff",
+  "#05ffbd"
+ ],
+ "cool": true,
+ "sound": true,
+ "scenes": [
+  {
+   "seconds": 4.6,
+   "world": "structure",
+   "big": "Sound goes in.\nBangla comes out.",
+   "style": [
+    "crystal",
+    "crystal"
+   ],
+   "color": [
+    null,
+    "gold"
+   ]
+  },
+  {
+   "seconds": 10,
+   "world": "ribs",
+   "screen": "terminal.mp4",
+   "text": "Three *commands*.",
+   "accent": "orange",
+   "pane": "frame"
+  },
+  {
+   "seconds": 16.6,
+   "world": "ribs",
+   "screen": "page.mp4",
+   "text": "Key, tempo, then the *words*.",
+   "accent": "orange"
+  },
+  {
+   "seconds": 6.8,
+   "world": "metal",
+   "cards": [
+    [
+     "One is missing?",
+     "It tries the next engine."
+    ],
+    [
+     "Still nothing?",
+     "And the next one after that."
+    ],
+    [
+     "One works",
+     "It does your song."
+    ]
+   ],
+   "cardColor": "red"
+  },
+  {
+   "seconds": 6.8,
+   "world": "metal",
+   "cards": [
+    [
+     "Laptop",
+     "Same line."
+    ],
+    [
+     "Server",
+     "Same line."
+    ],
+    [
+     "Phone",
+     "Same line."
+    ],
+    [
+     "Raspberry Pi",
+     "Same line."
+    ]
+   ],
+   "cardColor": "red"
+  },
+  {
+   "seconds": 4.6,
+   "world": "structure",
+   "big": "11 ways to listen.\n8 ways to speak.",
+   "style": [
+    "steel",
+    "steel"
+   ],
+   "color": [
+    null,
+    "orange"
+   ]
+  },
+  {
+   "seconds": 5,
+   "world": "metal",
+   "big": "MASH-Mix\nengine",
+   "style": [
+    "steel",
+    "crystal"
+   ],
+   "color": [
+    null,
+    "gold"
+   ],
+   "text": "Free and open source. MASHWOOD CREATIONS",
+   "small": true
+  }
+ ]
+}

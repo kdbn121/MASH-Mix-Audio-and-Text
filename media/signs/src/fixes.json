@@ -1,0 +1,52 @@
+{
+ "title": "Made for *songs*",
+ "sub": "What goes wrong with music, and what it does about it.",
+ "rows": [
+  [
+   {
+    "title": "Music only parts",
+    "lines": [
+     "Skipped, no invented words."
+    ],
+    "color": "orange"
+   },
+   {
+    "title": "Voice under the mix",
+    "lines": [
+     "Can be split out first."
+    ],
+    "color": "gold"
+   },
+   {
+    "title": "Loops",
+    "lines": [
+     "Repeated lines are removed."
+    ],
+    "color": "green"
+   }
+  ],
+  [
+   {
+    "title": "Wrong script",
+    "lines": [
+     "Turned back into Bangla letters."
+    ],
+    "color": "aqua"
+   },
+   {
+    "title": "Long lines",
+    "lines": [
+     "Cut at the pauses."
+    ],
+    "color": "blue"
+   },
+   {
+    "title": "Broken letters",
+    "lines": [
+     "That line is dropped."
+    ],
+    "color": "orange"
+   }
+  ]
+ ]
+}

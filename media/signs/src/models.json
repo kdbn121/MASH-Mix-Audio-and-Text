@@ -1,0 +1,31 @@
+{
+ "title": "The model *matters most*",
+ "sub": "Words wrong on Bengali speech. Lower is better.",
+ "signs": [
+  {
+   "title": "General model",
+   "lines": [
+    "openai/whisper-large-v3"
+   ],
+   "number": "55%",
+   "color": "orange"
+  },
+  {
+   "title": "Bangla fine tune",
+   "lines": [
+    "mozilla-ai/whisper-large-v3-bn"
+   ],
+   "number": "9.7%",
+   "color": "gold"
+  },
+  {
+   "title": "Fast Bangla",
+   "lines": [
+    "mozilla-ai/whisper-large-v3-turbo-bn",
+    "Four times faster. The recommended one."
+   ],
+   "number": "11%",
+   "color": "green"
+  }
+ ]
+}
